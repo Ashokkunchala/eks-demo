@@ -41,5 +41,9 @@ GitHub Actions validate Terraform and Kubernetes configuration and scan the repo
 ## Production hardening
 Before production, add remote Terraform state/locking, protected deployment environments, restricted EKS API access, AWS Load Balancer Controller, ExternalDNS, certificate management, a deliberate autoscaling strategy, backup/restore, centralized logs, image signing/scanning, and separated AWS accounts.
 
+## Troubleshooting
+
+Real-time EKS failure scenarios with the exact error text, the command that surfaces it, the output that tells the causes apart, and the proof of fix: [docs/eks-real-time-issues.md](./docs/eks-real-time-issues.md).
+
 ## License
 MIT
